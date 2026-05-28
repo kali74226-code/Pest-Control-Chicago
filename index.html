@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pest Control Chicago IL | Premium Bug Control Solutions</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght=0,300;0,450;0,600;0,700&family=Playfair+Display:ital,wght=0,600;1,400&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <style>
+        :root {
+            --dark-bg: #071208;
+            --panel-bg: rgba(13, 26, 15, 0.82);
+            --brand-yellow: #facc15;
+            --brand-yellow-hover: #eab308;
+            --brand-green: #142916;
+            --card-border: rgba(250, 204, 21, 0.25);
+            --soft-cream: #f4f7f4;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: linear-gradient(135deg, #050b06 0%, #0c1f0e 50%, #060d07 100%);
+            background-attachment: fixed;
+            color: var(--soft-cream);
+            overflow-x: hidden;
+        }
+
+        .serif-font {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* 3D Particle Background Canvas Layer */
+        #biophilic-canvas {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 1;
+            pointer-events: none;
+            opacity: 0.35;
+        }
+
+        /* High-Contrast Glassmorphism HUD Panels with Yellow Identity */
+        .glass-card {
+            background: var(--panel-bg);
+            border: 1px solid var(--card-border);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-card:hover {
+            border-color: var(--brand-yellow);
+            transform: translateY(-4px);
+            box-shadow: 0 30px 60px rgba(250, 204, 21, 0.25);
+        }
+
+        /* Target Highlighting on Scroll Navbar Links */
+        .active-link {
+            color: var(--brand-yellow) !important;
+            text-shadow: 0 0 12px rgba(250, 204, 21, 0.6);
+            border-bottom: 2px solid var(--brand-yellow);
+        }
+
+        /* Scrollbar customization */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: var(--dark-bg); }
+        ::-webkit-scrollbar-thumb { background: #1f4222; border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--brand-yellow); }
+    </style>
+</head>
+<body>
+
+    <!-- Ambient 3D Ecosystem Particle Stream Layer -->
+    <div id="biophilic-canvas"></div>
+
+    <!-- Active System Protection Status -->
+    <div class="fixed bottom-6 left-6 z-50 glass-card px-5 py-2.5 rounded-full flex items-center space-x-3 text-xs">
+        <span class="flex h-2 w-2 relative">
+            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-yellow-400 opacity-75"></span>
+            <span class="relative inline-flex rounded-full h-2 w-2 bg-yellow-500"></span>
+        </span>
+        <span class="text-[11px] tracking-wider font-mono text-stone-300">SHIELD MAX: ACTIVE</span>
+        <button id="audio-toggle" class="text-yellow-400 hover:text-white transition-colors ml-1">
+            <i class="fa-solid fa-volume-high"></i>
+        </button>
+        <audio id="ambient-audio" loop autoplay src="https://assets.mixkit.co/active_storage/sfx/2438/2438-84.wav"></audio>
+    </div>
+
+    <!-- Permanent Dynamic HUD Header (Navbar) -->
+    <header class="fixed top-0 left-0 w-full z-40 px-6 py-4">
+        <div class="max-w-7xl mx-auto flex items-center justify-between glass-card px-6 py-2 rounded-2xl">
+
+            <!-- Embedded SVG Logo Design with Bug Matrix Motif -->
+            <a href="#home" class="flex items-center space-x-3 group py-1">
+                <svg width="48" height="48" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" class="transition-transform duration-500 group-hover:scale-105">
+                    <defs>
+                        <radialGradient id="yellowGlow" cx="50%" cy="50%" r="50%">
+                            <stop offset="0%" stop-color="#facc15" stop-opacity="0.35"/>
+                            <stop offset="100%" stop-color="#facc15" stop-opacity="0"/>
+                        </radialGradient>
+                    </defs>
+                    <polygon points="50,5 90,25 90,75 50,95 10,75 10,25" fill="#0d1a0f" stroke="#facc15" stroke-width="3" />
+                    <circle cx="50" cy="50" r="25" fill="url(#yellowGlow)" />
+                    <ellipse cx="50" cy="50" rx="8" ry="12" fill="#facc15" />
+                    <circle cx="50" cy="34" r="4" fill="#facc15" />
+                    <!-- Bug Legs SVG -->
+                    <path d="M 38 42 Q 32 40 30 46 M 36 50 Q 28 50 26 56 M 38 58 Q 30 62 28 68" stroke="#facc15" stroke-width="2.5" fill="none" />
+                    <path d="M 62 42 Q 68 40 70 46 M 64 50 Q 72 50 74 56 M 62 58 Q 70 62 72 68" stroke="#facc15" stroke-width="2.5" fill="none" />
+                    <!-- Target crosshair overlay -->
+                    <circle cx="50" cy="50" r="18" fill="none" stroke="#ef4444" stroke-width="2" />
+                    <line x1="50" y1="24" x2="50" y2="76" stroke="#ef4444" stroke-width="2" />
+                    <line x1="24" y1="50" x2="76" y2="50" stroke="#ef4444" stroke-width="2" />
+                </svg>
+                <div class="leading-none">
+                    <span class="text-white font-bold text-xs tracking-wider block">PEST CONTROL</span>
+                    <span class="text-yellow-400 font-mono text-[10px] font-bold tracking-widest uppercase">CHICAGO IL</span>
+                </div>
+            </a>
+
+            <!-- Continuous Navigation -->
+            <nav class="hidden md:flex space-x-6 text-xs font-semibold uppercase tracking-wider text-stone-200">
+                <a href="#home" class="nav-item active-link transition-all py-1">Welcome Matrix</a>
+                <a href="#all-in-one" class="nav-item hover:text-yellow-400 transition-all py-1">Capabilities</a>
+                <a href="#downfalls" class="nav-item hover:text-yellow-400 transition-all py-1">Infestation Threats</a>
+                <a href="#benefits" class="nav-item hover:text-yellow-400 transition-all py-1">Elite Benefits</a>
+                <a href="#prevention" class="nav-item hover:text-yellow-400 transition-all py-1">Prevention Rules</a>
+            </nav>
+
+            <!-- Action Trigger -->
+            <a href="#booking" class="px-5 py-2.5 bg-gradient-to-r from-yellow-400 to-amber-500 text-stone-950 font-bold rounded-xl text-xs uppercase tracking-wider shadow-lg transition-all transform hover:-translate-y-0.5 hover:shadow-yellow-500/30">
+                <i class="fa-solid fa-crosshairs mr-1.5 animate-spin text-[10px]"></i> Get Bug Control
+            </a>
+        </div>
+    </header>
+
+    <!-- MAIN LANDING CONTENT STREAM -->
+    <main class="relative z-10 max-w-7xl mx-auto px-6 space-y-36 pb-24 pt-32">
+
+        <!-- SECTION 1: CORE HERO CONTAINER WITH INTRO TEXT -->
+        <section id="home" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center min-h-[65vh] scroll-mt-32">
+            <div class="lg:col-span-7 relative">
+                <div class="absolute -left-6 top-0 w-1 h-24 bg-gradient-to-b from-yellow-400 to-transparent"></div>
+                <span class="text-xs font-mono uppercase tracking-widest text-yellow-400 block mb-4">// <i class="fa-solid fa-shield-halved"></i> #1 Best Bug Control Solution In Chicago</span>
+                <h1 class="text-4xl md:text-6xl font-light leading-[1.2] mb-6 text-white">
+                    Welcome to <span class="italic text-yellow-400 serif-font">Pest Control Chicago IL</span>.
+                </h1>
+                <p class="text-stone-200 text-sm md:text-base mb-6 leading-relaxed max-w-2xl">
+                    Over the years, homeowners have been put under an immense amount of stress for various reasons. They’re required to work hard throughout the week, in order to pay their bills and keep the lights on. From time to time a disaster can strike and the homeowner will need a little bit of assistance. This is true, when it comes to an insect infestation.
+                </p>
+                <p class="text-stone-300 text-xs md:text-sm mb-8 leading-relaxed max-w-2xl border-l-2 border-yellow-400/40 pl-4 italic">
+                    Most homeowners have no clue how to rid their homes of rodents, rats, mice, or cockroaches. Pest management probably feels like something from another planet. Fortunately, the over the counter products are only capable of eradicating bed bugs and ants for a limited period of time. The good news is that you’ve found the best bug control solution and we’ll be able to help you rid your home of those stubborn pests.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#booking" class="px-7 py-4 bg-yellow-400 hover:bg-yellow-500 text-stone-950 font-bold rounded-xl text-xs uppercase tracking-wider shadow-xl transition-all flex items-center space-x-3">
+                        <span>Get Expert Guidance</span>
+                        <i class="fa-solid fa-arrow-right-long text-stone-950"></i>
+                    </a>
+                    <a href="#all-in-one" class="px-7 py-4 border border-yellow-400/30 hover:border-yellow-400 text-stone-300 font-semibold rounded-xl text-xs uppercase tracking-wider transition-all">
+                        View Our Spectrum
+                    </a>
+                </div>
+            </div>
+
+            <!-- Side Dispatch HUD Panel -->
+            <div class="lg:col-span-5 space-y-6">
+                <div class="glass-card p-6 rounded-2xl border-t-2 border-yellow-400 bg-stone-950/50">
+                    <div class="flex items-center space-x-4 mb-4">
+                        <div class="p-2 bg-yellow-400/10 rounded-xl text-yellow-400 font-bold text-xs font-mono flex items-center gap-1">
+                            <i class="fa-solid fa-spider animate-pulse"></i> DISPATCH
+                        </div>
+                        <div>
+                            <h3 class="text-white font-bold text-sm">Mainquarters Line</h3>
+                            <p class="text-[10px] font-mono text-yellow-400 uppercase">// Secure Verification</p>
+                        </div>
+                    </div>
+
+                    <div class="space-y-3 font-mono text-xs text-stone-300">
+                        <div class="flex items-start space-x-3">
+                            <i class="fa-solid fa-location-dot text-yellow-400 mt-0.5 w-4"></i>
+                            <span>1926 W Harrison St<br>Chicago, IL 60612</span>
+                        </div>
+                        <div class="flex items-center space-x-3 text-yellow-400 font-bold text-sm">
+                            <i class="fa-solid fa-phone w-4"></i>
+                            <span>(773) 466-9932</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fa-solid fa-clock w-4 text-yellow-400"></i>
+                            <span>Mon-Fri 9am-6pm / Sat 9am-3pm</span>
+                        </div>
+                        <div class="flex items-center space-x-3 border-t border-stone-800 pt-3 mt-1">
+                            <i class="fa-regular fa-envelope w-4 text-yellow-400"></i>
+                            <span class="text-stone-400">support@getridofthosebugs.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="p-5 bg-gradient-to-br from-yellow-500/10 to-transparent rounded-2xl border border-yellow-400/30 relative overflow-hidden">
+                    <i class="fa-solid fa-locust absolute right-4 bottom-2 text-yellow-400/5 text-5xl"></i>
+                    <span class="text-xs font-bold text-yellow-400 uppercase block mb-1">Unmatched Sanctuary Transformation</span>
+                    <p class="text-stone-300 text-xs leading-relaxed">
+                        When your home becomes overrun with carpet beetles or mosquitoes, you will have a tremendously difficult time trying to relax in your own home. In fact, your sanctuary will be transformed into a nightmare, until these bugs are eliminated.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 2: WE CAN DO IT ALL (IMAGE 1 INTEGRATION) -->
+        <section id="all-in-one" class="scroll-mt-28 space-y-12">
+            <div class="p-8 rounded-3xl bg-gradient-to-r from-yellow-400/10 via-stone-900/60 to-transparent border border-yellow-400/20 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                <div class="lg:col-span-5 space-y-4">
+                    <span class="text-xs font-mono uppercase tracking-widest text-yellow-400 block">// SERVICE SPECTRUM</span>
+                    <h2 class="text-3xl md:text-4xl font-light text-white">We Can Do It All</h2>
+                    <p class="text-stone-300 text-xs md:text-sm leading-relaxed">
+                        When you’re looking for maintenance and pest solutions, you need to get in touch with us. We’re capable of taking care of everything. We can serve as your ant exterminators and we can also remove nuisance wildlife from your property.
+                    </p>
+                    <!-- Image 1 -->
+                    <div class="overflow-hidden rounded-xl border border-yellow-400/20 h-44 bg-stone-950">
+                        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=600" alt="Advanced tech inspection environment" class="w-full h-full object-cover opacity-60 filter grayscale contrast-125 mix-blend-luminosity hover:opacity-80 transition-opacity">
+                    </div>
+                </div>
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div class="p-5 bg-stone-900/80 rounded-xl border-l-2 border-yellow-400 space-y-1">
+                        <h4 class="text-white text-xs font-bold uppercase tracking-wider"><i class="fa-solid fa-bugs text-yellow-400 mr-1"></i> Well-Rounded Specialists</h4>
+                        <p class="text-stone-400 text-xs">We are the most well-rounded pest control specialists in your area and we’ll do everything possible to get the job done right.</p>
+                    </div>
+                    <div class="p-5 bg-stone-900/80 rounded-xl border-l-2 border-yellow-400 space-y-1">
+                        <h4 class="text-white text-xs font-bold uppercase tracking-wider"><i class="fa-solid fa-shrimp text-yellow-400 mr-1"></i> Chicago Bed Bug Rectification</h4>
+                        <p class="text-stone-400 text-xs">We are a bed bug exterminator and we’ll be able to rectify your Chicago pest problem in a jiffy.</p>
+                    </div>
+                    <div class="p-5 bg-stone-900/80 rounded-xl border-l-2 border-yellow-400 space-y-1">
+                        <h4 class="text-white text-xs font-bold uppercase tracking-wider"><i class="fa-solid fa-worm text-yellow-400 mr-1"></i> Animal & Rodent Control</h4>
+                        <p class="text-stone-400 text-xs">Whether you’re in need of animal removal or rodent control solutions, you can count on us. Choose us as your Chicago exterminator.</p>
+                    </div>
+                    <div class="p-5 bg-stone-900/80 rounded-xl border-l-2 border-yellow-400 space-y-1">
+                        <h4 class="text-white text-xs font-bold uppercase tracking-wider"><i class="fa-solid fa-magnifying-glass-plus text-yellow-400 mr-1"></i> Home Inspections & More</h4>
+                        <p class="text-stone-400 text-xs">Our team has been serving Chicago for many years. Our mice and rat removal make us the top pest control company in the area.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3: THE DOWNFALLS OF INFESTATION -->
+        <section id="downfalls" class="scroll-mt-28 space-y-12">
+            <div class="text-center max-w-3xl mx-auto space-y-3">
+                <span class="text-xs font-mono uppercase tracking-widest text-yellow-400 block">// THE RECONNAISSANCE REPORT</span>
+                <h2 class="text-3xl md:text-4xl font-light text-white">The Severe Downfalls of a Bug Infestation</h2>
+                <p class="text-stone-300 text-xs md:text-sm">
+                    Here at Pest Control Chicago IL, we understand your concerns and would like to be able to provide you with a bit of guidance. Discover the structural and lifestyle downfalls below.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- Comfort Downfall -->
+                <div class="glass-card p-6 rounded-2xl border-b-4 border-transparent hover:border-yellow-400 relative">
+                    <i class="fa-solid fa-mosquito absolute right-4 top-4 text-stone-600/20 text-3xl"></i>
+                    <div class="w-10 h-10 rounded-lg bg-yellow-400/10 flex items-center justify-center text-yellow-400 mb-4"><i class="fa-solid fa-couch"></i></div>
+                    <h3 class="text-white font-bold text-sm mb-2">Absolute Discomfort</h3>
+                    <p class="text-stone-300 text-xs leading-relaxed">The most notable downfall of all is the discomfort an insect problem will bring. A homeowner should feel comfortable and relaxed in their home, but this will not be possible, when it has become flooded with bugs.</p>
+                </div>
+
+                <!-- Expense Downfall -->
+                <div class="glass-card p-6 rounded-2xl border-b-4 border-transparent hover:border-yellow-400 relative">
+                    <i class="fa-solid fa-shrimp absolute right-4 top-4 text-stone-600/20 text-3xl"></i>
+                    <div class="w-10 h-10 rounded-lg bg-yellow-400/10 flex items-center justify-center text-yellow-400 mb-4"><i class="fa-solid fa-receipt"></i></div>
+                    <h3 class="text-white font-bold text-sm mb-2">Abundance of Expenses</h3>
+                    <p class="text-stone-300 text-xs leading-relaxed">A bug infestation could very well run into an abundance of expenses. This is especially true, if you choose to combat the bugs on your own. The cost of supplies and sprays will begin to add up, as their ineffectiveness begins to show through.</p>
+                </div>
+
+                <!-- Structural Damage Downfall -->
+                <div class="glass-card p-6 rounded-2xl border-b-4 border-transparent hover:border-yellow-400 relative">
+                    <i class="fa-solid fa-spider absolute right-4 top-4 text-stone-600/20 text-3xl"></i>
+                    <div class="w-10 h-10 rounded-lg bg-yellow-400/10 flex items-center justify-center text-yellow-400 mb-4"><i class="fa-solid fa-trowel-bricks"></i></div>
+                    <h3 class="text-white font-bold text-sm mb-2">Enormous Damage</h3>
+                    <p class="text-stone-300 text-xs leading-relaxed">Some bugs can do an enormous amount of damage to your home. This is especially true with termites. A severe termite problem will require a little home renovation in the long run.</p>
+                </div>
+
+                <!-- Time Consumption Downfall -->
+                <div class="glass-card p-6 rounded-2xl border-b-4 border-transparent hover:border-yellow-400 relative">
+                    <i class="fa-solid fa-bug absolute right-4 top-4 text-stone-600/20 text-3xl"></i>
+                    <div class="w-10 h-10 rounded-lg bg-yellow-400/10 flex items-center justify-center text-yellow-400 mb-4"><i class="fa-solid fa-hourglass-half"></i></div>
+                    <h3 class="text-white font-bold text-sm mb-2">Time Substantial Loss</h3>
+                    <p class="text-stone-300 text-xs leading-relaxed">Not only will bugs make you insane, they’ll consume a substantial amount of your time. Attempting to fix the problem on your own will likely require you to leave your home and treat it for several days. Most people do not have this amount of free time and your pets and children can easily compound the problem.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4: THE BENEFITS OF OUR COMPANY -->
+        <section id="benefits" class="scroll-mt-28 space-y-12">
+            <div class="text-center max-w-2xl mx-auto space-y-2">
+                <span class="text-xs font-mono uppercase tracking-widest text-yellow-400 block">// PREMIUM STRENGTHS</span>
+                <h2 class="text-3xl font-light text-white">Why We Stand At The Top Of The Pack</h2>
+                <p class="text-stone-400 text-xs">Below, you will find a list of benefits associated with our bed bug control company and our home repairs solutions.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-6 bg-stone-900/60 rounded-2xl border border-yellow-400/20 hover:border-yellow-400/60 transition-all">
+                    <div class="text-yellow-400 text-xl mb-3"><i class="fa-solid fa-user-shield"></i></div>
+                    <h4 class="text-white font-bold text-sm mb-1">Thoroughly Trained Reps</h4>
+                    <p class="text-stone-300 text-xs leading-relaxed">Our pest identification representatives are thoroughly trained, before they’re allowed to treat any home. Rest assured knowing they’ll rectify your problem professionally.</p>
+                </div>
+                <div class="p-6 bg-stone-900/60 rounded-2xl border border-yellow-400/20 hover:border-yellow-400/60 transition-all">
+                    <div class="text-yellow-400 text-xl mb-3"><i class="fa-solid fa-eye-slash"></i></div>
+                    <h4 class="text-white font-bold text-sm mb-1">Covert & Discreet Delivery</h4>
+                    <p class="text-stone-300 text-xs leading-relaxed">Our services are carried out in a covert manner. During the treatment of your home, your neighbors will never know why we’re there.</p>
+                </div>
+                <div class="p-6 bg-stone-900/60 rounded-2xl border border-yellow-400/20 hover:border-yellow-400/60 transition-all">
+                    <div class="text-yellow-400 text-xl mb-3"><i class="fa-solid fa-ban-bug animate-pulse"></i></div>
+                    <h4 class="text-white font-bold text-sm mb-1">Entirely Safe Techniques</h4>
+                    <p class="text-stone-300 text-xs leading-relaxed">The techniques and products utilized by our technicians are entirely safe. We wouldn’t use harmful chemicals in our homes and we won't in yours!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5: PREVENTION STRATEGIES AND MATRICES -->
+        <section id="prevention" class="scroll-mt-28 space-y-12">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-5 space-y-4">
+                    <span class="text-xs font-mono uppercase tracking-widest text-yellow-400 block">// PREVENTATIVE PROTOCOLS</span>
+                    <h2 class="text-3xl md:text-4xl font-light text-white">Prevention Is The Best Solution</h2>
+                    <p class="text-stone-300 text-xs md:text-sm leading-relaxed">
+                        With this in mind, it is best to try and prevent an infestation, before it occurs. Our home inspectors will most definitely be able to help. Use these vital tactical tips for further protecting your home from an infestation.
+                    </p>
+
+                    <!-- Image 2 -->
+                    <div class="overflow-hidden rounded-xl border border-yellow-400/20 h-40 bg-stone-950 mt-2">
+                        <img src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&q=80&w=600" alt="Home validation structural clean architecture" class="w-full h-full object-cover opacity-50 filter sepia contrast-115 hover:opacity-75 transition-opacity">
+                    </div>
+
+                    <div class="p-4 bg-yellow-400/10 border-l-4 border-yellow-400 rounded-r-xl text-xs text-yellow-300">
+                        <strong>Scope Parameters:</strong> We’re capable of serving everyone. We can help residential clients and Chicago Illinois business owners.
+                    </div>
+                </div>
+
+                <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <!-- Rule 1 -->
+                    <div class="glass-card p-6 rounded-2xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-yellow-400/5 rounded-bl-full flex items-center justify-center font-mono font-bold text-yellow-400/10 text-xl">01</div>
+                        <h4 class="text-white font-bold text-sm mb-2 pr-10"><i class="fa-solid fa-people-arrows text-yellow-400 mr-1"></i> Visitor Awareness</h4>
+                        <p class="text-stone-300 text-xs leading-relaxed">Be careful of who you let into your home. Many bugs can travel on people’s clothing and can be taken from one home to another. If you have a friend or family member, who is combating an infestation, you shouldn’t invite them over to your home.</p>
+                    </div>
+
+                    <!-- Rule 2 -->
+                    <div class="glass-card p-6 rounded-2xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-yellow-400/5 rounded-bl-full flex items-center justify-center font-mono font-bold text-yellow-400/10 text-xl">02</div>
+                        <h4 class="text-white font-bold text-sm mb-2 pr-10"><i class="fa-solid fa-box-open text-yellow-400 mr-1"></i> Used Items Control</h4>
+                        <p class="text-stone-300 text-xs leading-relaxed">Purchasing used furniture and clothing can also be a problem. These items could very well carry pests. Thoroughly wash these items, before bringing them inside.</p>
+                    </div>
+
+                    <!-- Rule 3 -->
+                    <div class="glass-card p-6 rounded-2xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-yellow-400/5 rounded-bl-full flex items-center justify-center font-mono font-bold text-yellow-400/10 text-xl">03</div>
+                        <h4 class="text-white font-bold text-sm mb-2 pr-10"><i class="fa-solid fa-screwdriver-wrench text-yellow-400 mr-1"></i> Structural Sealing</h4>
+                        <p class="text-stone-300 text-xs leading-relaxed">Always seal off the cracks in your home or apartment. If the insects can find a way to enter your home, they will. Even the smallest of cracks could give them entry, so seal them off, before it is too late.</p>
+                    </div>
+
+                    <!-- Rule 4 -->
+                    <div class="glass-card p-6 rounded-2xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 w-24 h-24 bg-yellow-400/5 rounded-bl-full flex items-center justify-center font-mono font-bold text-yellow-400/10 text-xl">04</div>
+                        <h4 class="text-white font-bold text-sm mb-2 pr-10"><i class="fa-solid fa-plane-arrival text-yellow-400 mr-1"></i> Vacation Hygiene</h4>
+                        <p class="text-stone-300 text-xs leading-relaxed">Going on a vacation can be relaxing and will help you eliminate your stress, but it could also be problematic, if you spend the night at a motel. Wash your clothing and dry everything carefully, before bringing the items back into your home.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 6: INTERACTIVE BOOKING HUD PANEL -->
+        <section id="booking" class="scroll-mt-28 glass-card rounded-3xl p-8 md:p-12 relative overflow-hidden">
+            <div class="absolute top-0 right-0 p-4 font-mono text-[9px] uppercase tracking-widest text-stone-400">MANIFEST // CHICAGO-IL-2026</div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-4 space-y-4">
+                    <span class="text-xs font-mono font-bold text-yellow-400 tracking-widest block uppercase">// INITIALIZE HOME INSPECTOR DISPATCH</span>
+                    <h2 class="text-3xl font-light text-white">Schedule Certified Home Audit</h2>
+                    <p class="text-stone-300 text-xs leading-relaxed">
+                        Input your residential parameters below. Our professional Chicago pest control squad will review your data manifest and allocate optimized containment solutions.
+                    </p>
+
+                    <div class="p-4 bg-stone-950/80 rounded-xl border border-yellow-400/30 font-mono text-xs text-stone-200 space-y-2">
+                        <div class="flex justify-between"><span class="text-stone-400">Extermination Center:</span><span class="text-yellow-400 font-bold">ONLINE</span></div>
+                        <div class="flex justify-between"><span class="text-stone-400">Response Hot-Line:</span><span class="text-white font-bold">(773) 466-9932</span></div>
+                    </div>
+                </div>
+
+                <!-- Interactive Booking Form -->
+                <div class="lg:col-span-8 bg-stone-950/40 p-6 md:p-8 rounded-2xl border border-yellow-400/20">
+                    <form class="space-y-6" onsubmit="executeManifestDelivery(event)">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs font-semibold text-stone-300 mb-2">Homeowner Full Name</label>
+                                <div class="relative">
+                                    <i class="fa-regular fa-user absolute left-4 top-3.5 text-stone-400 text-xs"></i>
+                                    <input type="text" placeholder="John Doe" required class="w-full bg-[#0d1a0f] border border-stone-700 focus:border-yellow-400 rounded-xl pl-10 pr-4 py-3 text-xs text-white outline-none transition-all">
+                                </div>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-stone-300 mb-2">Communications Endpoint (Phone)</label>
+                                <div class="relative">
+                                    <i class="fa-solid fa-phone absolute left-4 top-3.5 text-stone-400 text-xs"></i>
+                                    <input type="tel" placeholder="(773) 466-9932" required class="w-full bg-[#0d1a0f] border border-stone-700 focus:border-yellow-400 rounded-xl pl-10 pr-4 py-3 text-xs text-white outline-none transition-all">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6">
+                            <div>
+                                <label class="block text-xs font-semibold text-stone-300 mb-2">Target Vector Spectrum</label>
+                                <select class="w-full bg-[#0d1a0f] border border-stone-700 focus:border-yellow-400 rounded-xl px-4 py-3 text-xs text-stone-200 outline-none transition-all">
+                                    <option>Bed Bug Infestation Matrix</option>
+                                    <option>Subterranean Termite Problem</option>
+                                    <option>Carpet Beetles & Mosquitoes</option>
+                                    <option>Rodents, Rats, Mice, or Cockroaches</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-stone-300 mb-2">Approximate Property Footprint</label>
+                                <select class="w-full bg-[#0d1a0f] border border-stone-700 focus:border-yellow-400 rounded-xl px-4 py-3 text-xs text-stone-200 outline-none transition-all">
+                                    <option>Standard Apartment / Suite</option>
+                                    <option>Residential Under 4,000 sq ft</option>
+                                    <option>Premium Residential Complex</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold text-stone-300 mb-2">Preferred Launch Window</label>
+                                <input type="date" required class="w-full bg-[#0d1a0f] border border-stone-700 focus:border-yellow-400 rounded-xl px-4 py-2.5 text-xs text-stone-200 outline-none transition-all">
+                            </div>
+                        </div>
+
+                        <div class="p-4 bg-[#0d1a0f] border border-yellow-400/20 rounded-xl flex items-start space-x-3">
+                            <input type="checkbox" id="compliance" required class="mt-1 accent-yellow-400">
+                            <label for="compliance" class="text-[11px] text-stone-300 leading-relaxed cursor-pointer select-none">
+                                I request immediate scheduling of advanced maintenance and pest elimination lines under correct structural compliance regulations.
+                            </label>
+                        </div>
+
+                        <div class="flex justify-end pt-2">
+                            <button type="submit" class="px-8 py-3.5 bg-gradient-to-r from-yellow-400 to-amber-500 text-stone-950 font-bold rounded-xl shadow-xl hover:brightness-110 text-xs uppercase tracking-widest transition-all">
+                                Transmit Dispatch Manifest 🔒
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Permanent Minimal Corporate Footer -->
+    <footer class="border-t border-yellow-400/10 bg-[#040a05] py-8 text-stone-400 text-xs font-mono relative z-10">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+            <p>&copy; 2026 Pest Control Chicago IL. 1926 W Harrison St, Chicago, IL 60612. All rights preserved.</p>
+            <div class="flex space-x-6 text-[10px]">
+                <span>NYC Branch: EZ Bed Bug Exterminator NYC</span>
+                <span>Detroit Branch: Home Defense Pest Services</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Three.js Ambient Particle System Engine -->
+    <script>
+        let scene, camera, renderer, molecularNodes = [];
+        const canvasContainer = document.getElementById('biophilic-canvas');
+
+        init3DEnvironment();
+        animate3DEnvironment();
+
+        function init3DEnvironment() {
+            scene = new THREE.Scene();
+            scene.fog = new THREE.FogExp2(0x071208, 0.04);
+
+            camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+            camera.position.z = 40;
+
+            renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+            renderer.setSize(window.innerWidth, window.innerHeight);
+            renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+            canvasContainer.appendChild(renderer.domElement);
+
+            const ambientLight = new THREE.AmbientLight(0x0d1a0f, 2.0);
+            scene.add(ambientLight);
+
+            const directionalLight = new THREE.DirectionalLight(0xfacc15, 1.5);
+            directionalLight.position.set(10, 30, 20);
+            scene.add(directionalLight);
+
+            const nodeGeom = new THREE.IcosahedronGeometry(0.22, 1);
+            const palette = [0xfacc15, 0xeab308, 0x22c55e, 0x15803d];
+
+            for(let i=0; i<85; i++) {
+                const pickedColor = palette[Math.floor(Math.random() * palette.length)];
+                const mat = new THREE.MeshLambertMaterial({
+                    color: pickedColor,
+                    flatShading: true,
+                    transparent: true,
+                    opacity: 0.65
+                });
+
+                const mesh = new THREE.Mesh(nodeGeom, mat);
+                mesh.position.set(
+                    (Math.random() - 0.5) * 75,
+                    (Math.random() - 0.5) * 55,
+                    (Math.random() - 0.5) * 55
+                );
+
+                mesh.userData = {
+                    speed: 0.003 + Math.random() * 0.007,
+                    angle: Math.random() * Math.PI * 2
+                };
+
+                molecularNodes.push(mesh);
+                scene.add(mesh);
+            }
+
+            window.addEventListener('resize', handleWindowResize, false);
+        }
+
+        function handleWindowResize() {
+            camera.aspect = window.innerWidth / window.innerHeight;
+            camera.updateProjectionMatrix();
+            renderer.setSize(window.innerWidth, window.innerHeight);
+        }
+
+        function animate3DEnvironment() {
+            requestAnimationFrame(animate3DEnvironment);
+
+            molecularNodes.forEach((node) => {
+                node.userData.angle += 0.0018;
+                node.position.y += Math.sin(node.userData.angle) * 0.0025;
+                node.rotation.x += 0.002;
+                node.rotation.y += 0.002;
+            });
+
+            renderer.render(scene, camera);
+        }
+
+        const audioEl = document.getElementById('ambient-audio');
+        const audioBtn = document.getElementById('audio-toggle');
+        audioBtn.addEventListener('click', () => {
+            if (audioEl.paused) {
+                audioEl.play();
+                audioBtn.innerHTML = '<i class="fa-solid fa-volume-high"></i>';
+            } else {
+                audioEl.pause();
+                audioBtn.innerHTML = '<i class="fa-solid fa-volume-xmark"></i>';
+            }
+        });
+
+        function executeManifestDelivery(event) {
+            event.preventDefault();
+            alert('🔒 Pest Control Chicago Mainframe:\nYour dispatch log manifest has been successfully saved. A certified home inspector will call you at your endpoint shortly to secure the target perimeter.');
+            event.target.reset();
+        }
+
+        const sectionElements = document.querySelectorAll('section');
+        const navLinks = document.querySelectorAll('nav a');
+
+        window.addEventListener('scroll', () => {
+            let activeId = '';
+            sectionElements.forEach(sec => {
+                const top = sec.offsetTop;
+                if (pageYOffset >= top - 160) {
+                    activeId = sec.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active-link');
+                if (link.getAttribute('href') === `#${activeId}`) {
+                    link.classList.add('active-link');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
